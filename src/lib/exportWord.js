@@ -16,8 +16,7 @@ const pair = (d, zoneSize, numberSize) => [cell(txt(d.zone, zoneSize), GRID[0]),
 
 function labelRows(two, layout) {
   if (layout === 'number') return [
-    row(1928, two.map((d) => wide(txt(d.n, 140)))),
-    row(1984, two.map((d) => wide(img(barcodeCanvas(d.n), 310, 121)))),
+    row(3912, two.map((d) => wide(txt(d.n, 240)))),
   ]
   if (layout === 'zone') return [
     row(1814, two.flatMap((d) => pair(d, d.zone.length > 6 ? 32 : d.zone.length > 2 ? 64 : 128, 128))),

@@ -24,8 +24,7 @@ export function drawPage(canvas, zones, page, layout) {
     const bars = (a, b, w, h) => x.drawImage(barcodeCanvas(n), a * s, b * s, w * s, h * s)
     box(L, T, 98, 69)
     if (layout === 'number') {
-      box(L, T, 98, 34); text(n, L, T, 98, 34, 30)
-      bars(L + 8, T + 35.5, 82, 32)
+      text(n, L, T, 98, 69, 48)
     } else if (layout === 'zone') {
       box(L, T, 47, 32); box(L + 47, T, 51, 32)
       text(d.zone, L, T, 47, 32, long ? 7 : 22); text(n, L + 47, T, 51, 32, 24)
